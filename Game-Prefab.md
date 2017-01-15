@@ -1,6 +1,6 @@
 To start using the framework with Unity3D, import the Unity package into your project. This will add all of the required .NET libraries, as well as empty blueprint and game configuration files. Next, in your game scene, add the Game prefab provided with the package. Let’s take a look at this prefab in detail.
 
-[TODO: Add image]
+![](http://slashgames.org/framework/images/GamePrefab.png)
 
 The first MonoBehaviour attached to the Game prefab is the _GameBehaviour_. This behavior is the main interface between Unity3D and your game logic. It holds a reference to one of your Game objects, and passes Unity Update calls to that game. Calling GameBehaviour.StartGame or ticking the Start Immediately checkbox will use your game configuration, your blueprints, and start the specified game.
 
