@@ -1,6 +1,7 @@
 Sometimes your game logic itself has parameters you’ll want to tweak often, such as level time or game difficulty. You might have noticed that game systems are initialized using an attribute table, as well. You can use this attribute table to set up any parameters you like, just as you do with entity components.
 
-	[GameSystem]
+    [GameSystem]   
+    [InspectorType]   
 	public class LevelTimerSystem : GameSystem
 	{
 		/// <summary>
