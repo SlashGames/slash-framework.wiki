@@ -59,6 +59,10 @@ Given these blueprints, game systems can create the corresponding entities at ru
 	// Create knight entity.
 	var knightEntity = game.EntityManager.CreateEntity(knightBlueprint);
 
+Make sure to include the `Slash.ECS.Blueprints.Extensions` namespace to get some useful extension methods from the `EntityManagerExtensions` class which let the blueprints work together with the entity manager in a beautiful way 👍 
+
+    using Slash.ECS.Blueprints.Extensions;
+
 Finally, we are able to further configure our entities using hierarchical attribute tables. Say our level contains a whole army of knights. One of them is very unlucky and has been wounded in a previous battle. In the level editor, we create the wounded knight by adding an entity with the Knight blueprint. After that, we add an additional attribute table containing the new initial health value. This attribute table overrides the blueprint attribute table, replacing its values where applicable. We call this composition of a blueprint with an additional attribute table an entity configuration.
 
 Then, each game has a blueprint file with common game data, while each level consists of a list of entity configurations, making up the specific game entities of that level.
